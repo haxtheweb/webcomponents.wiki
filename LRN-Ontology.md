@@ -1,5 +1,4 @@
-# LRN Ontology
-A simple design language for expressing education concepts based on [webcomponents](http://webcomponents.org) and [atomic design](http://atomicdesign.bradfrost.com/table-of-contents/).
+A simple design language for expressing education concepts based on [web components](http://webcomponents.org) and [atomic design](http://atomicdesign.bradfrost.com/table-of-contents/).
 
 # Guiding Principles
 * Atomic Design. LRN focuses on the molecule and organism level
